@@ -27,6 +27,14 @@ The final model has about 4 M parameters, small enough to run on a phone. Grad-C
 
 Each milestone folder contains its report (PDF). Milestones 3 to 5 also include their Colab notebooks, and Milestones 4 and 5 include their figures.
 
+## View the notebooks
+
+If GitHub's preview doesn't load, open the notebooks in nbviewer:
+
+- [Milestone 3: Preprocessing](https://nbviewer.org/github/superAsiim/sheep-breed-classification/blob/main/milestone3_preprocessing/Milestone3_Preprocessing.ipynb)
+- [Milestone 4: Baseline](https://nbviewer.org/github/superAsiim/sheep-breed-classification/blob/main/milestone4_baseline/Milestone4_Baseline.ipynb)
+- [Milestone 5: Improvement](https://nbviewer.org/github/superAsiim/sheep-breed-classification/blob/main/milestone5_improvement/Milestone5_Improvement.ipynb)
+
 ## Preprocessing
 
 - Converted HEIC and WEBP images to JPEG.
